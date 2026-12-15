@@ -1,0 +1,5 @@
+[
+  { "studentId": "66001", "prefix": "นาย", "firstName": "สมชาย", "lastName": "ใจดี", "level": "ปวช.1", "room": "ปวช.1/1" },
+  { "studentId": "66002", "prefix": "นางสาว", "firstName": "สมหญิง", "lastName": "รักเรียน", "level": "ปวช.1", "room": "ปวช.1/1" },
+  { "studentId": "65010", "prefix": "นาย", "firstName": "ภูมิ", "lastName": "ดิจิทัล", "level": "ปวส.1", "room": "ปวส.1/2" }
+]
